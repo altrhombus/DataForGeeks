@@ -3,12 +3,12 @@
     "provider": "DataForGeeks",
     "apiVersion": "v2",
     "dataset": "exchange-server-build-numbers",
-    "recordCount": 349,
+    "recordCount": 350,
     "sourceUrls": [
       "https://learn.microsoft.com/en-us/exchange/new-features/build-numbers-and-release-dates"
     ],
-    "lastModified": "2026-11-01T12:36:30Z",
-    "lastCollected": "2026-11-01T12:36:30Z"
+    "lastModified": "2026-12-02T01:04:01Z",
+    "lastCollected": "2026-12-02T01:04:01Z"
   },
   "data": [
     {
@@ -106,7 +106,7 @@
       "product_name": "Update Rollup 5 for Exchange Server 2007 SP1",
       "exchange_version": "2007",
       "build": "8.1.336.1",
-      "build_long": "8.01.0336.01",
+      "build_long": "8.01.0336.001",
       "release_date": "2008-11-20"
     },
     {
@@ -2453,6 +2453,13 @@
       "build": "15.2.2562.56",
       "build_long": "15.02.2562.056",
       "release_date": "2026-10-13"
+    },
+    {
+      "product_name": "Exchange Server SE RTM Nov26SU",
+      "exchange_version": "SE",
+      "build": "15.2.2562.57",
+      "build_long": "15.02.2562.057",
+      "release_date": "2026-11-10"
     }
   ]
 }
