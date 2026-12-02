@@ -3,13 +3,13 @@
     "provider": "DataForGeeks",
     "apiVersion": "v2",
     "dataset": "dotnet-lifecycle",
-    "recordCount": 28,
+    "recordCount": 29,
     "sourceUrls": [
       "https://learn.microsoft.com/en-us/lifecycle/products/microsoft-net-framework",
       "https://learn.microsoft.com/en-us/lifecycle/products/microsoft-net-and-net-core"
     ],
-    "lastModified": "2026-05-28T02:04:20Z",
-    "lastCollected": "2026-05-28T02:04:20Z"
+    "lastModified": "2026-12-02T01:13:27Z",
+    "lastCollected": "2026-12-02T01:13:27Z"
   },
   "data": [
     {
@@ -17,6 +17,12 @@
       "version": "10",
       "release_date": "2025-11-11",
       "end_date": "2028-11-14"
+    },
+    {
+      "product": ".NET",
+      "version": "11",
+      "release_date": "2026-11-10",
+      "end_date": null
     },
     {
       "product": ".NET",
