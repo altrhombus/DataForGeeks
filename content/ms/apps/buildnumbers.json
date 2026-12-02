@@ -3,14 +3,21 @@
     "provider": "DataForGeeks",
     "apiVersion": "v2",
     "dataset": "m365-update-history",
-    "recordCount": 699,
+    "recordCount": 700,
     "sourceUrls": [
       "https://learn.microsoft.com/en-us/officeupdates/update-history-microsoft365-apps-by-date"
     ],
-    "lastModified": "2026-11-25T01:39:14Z",
-    "lastCollected": "2026-11-25T01:39:14Z"
+    "lastModified": "2026-12-02T09:32:12Z",
+    "lastCollected": "2026-12-02T09:32:12Z"
   },
   "data": [
+    {
+      "release_date": "2026-12-01",
+      "channel": "Current",
+      "build": "20625.20174",
+      "version": "2611",
+      "full_build": "16.0.20625.20174"
+    },
     {
       "release_date": "2026-11-23",
       "channel": "Current",
