@@ -1,6 +1,6 @@
 {
   "DataForGeeks": {
-    "LastUpdatedUTC": "2026-05-14T01:42:32.656074Z",
+    "LastUpdatedUTC": "2026-12-02T01:56:34.1794412Z",
     "SourceList": [
       "https://learn.microsoft.com/en-us/windows/win32/api/sysinfoapi/nf-sysinfoapi-getproductinfo"
     ]
@@ -457,6 +457,18 @@
       "Meaning": "Windows 10 Enterprise N Evaluation"
     },
     {
+      "Value": "PRODUCT_THINPC",
+      "Hex": "0x00000057",
+      "Dec": 87,
+      "Meaning": "Windows Thin PC"
+    },
+    {
+      "Value": "PRODUCT_EMBEDDED_INDUSTRY",
+      "Hex": "0x00000059",
+      "Dec": 89,
+      "Meaning": "Windows Embedded Industry"
+    },
+    {
       "Value": "PRODUCT_STORAGE_WORKGROUP_EVALUATION_SERVER",
       "Hex": "0x0000005F",
       "Dec": 95,
@@ -467,6 +479,12 @@
       "Hex": "0x00000060",
       "Dec": 96,
       "Meaning": "Storage Server Standard (evaluation installation)"
+    },
+    {
+      "Value": "PRODUCT_CORE_ARM",
+      "Hex": "0x00000061",
+      "Dec": 97,
+      "Meaning": "Windows RT"
     },
     {
       "Value": "PRODUCT_CORE_N",
@@ -503,6 +521,12 @@
       "Hex": "0x00000068",
       "Dec": 104,
       "Meaning": "Windows 10 Mobile"
+    },
+    {
+      "Value": "PRODUCT_INDUSTRY_HANDHELD",
+      "Hex": "0x00000076",
+      "Dec": 118,
+      "Meaning": "Windows Embedded Handheld"
     },
     {
       "Value": "PRODUCT_PPI_PRO",
@@ -565,6 +589,18 @@
       "Meaning": "Windows 10 Mobile Enterprise"
     },
     {
+      "Value": "PRODUCT_DATACENTER_NANO_SERVER",
+      "Hex": "0x0000008F",
+      "Dec": 143,
+      "Meaning": "Windows Server Datacenter Edition (Nano Server installation)"
+    },
+    {
+      "Value": "PRODUCT_STANDARD_NANO_SERVER",
+      "Hex": "0x00000090",
+      "Dec": 144,
+      "Meaning": "Windows Server Standard Edition (Nano Server installation)"
+    },
+    {
       "Value": "PRODUCT_DATACENTER_A_SERVER_CORE",
       "Hex": "0x00000091",
       "Dec": 145,
@@ -575,6 +611,18 @@
       "Hex": "0x00000092",
       "Dec": 146,
       "Meaning": "Server Standard, Semi-Annual Channel (core installation)"
+    },
+    {
+      "Value": "PRODUCT_DATACENTER_WS_SERVER_CORE",
+      "Hex": "0x00000093",
+      "Dec": 147,
+      "Meaning": "Windows Server Datacenter Edition (Server Core installation)"
+    },
+    {
+      "Value": "PRODUCT_STANDARD_WS_SERVER_CORE",
+      "Hex": "0x00000094",
+      "Dec": 148,
+      "Meaning": "Windows Server Standard Edition (Server Core installation)"
     },
     {
       "Value": "PRODUCT_PRO_WORKSTATION",
@@ -611,6 +659,12 @@
       "Hex": "0x000000BF",
       "Dec": 191,
       "Meaning": "Windows IoT Enterprise LTSC"
+    },
+    {
+      "Value": "PRODUCT_DATACENTER_SERVER_AZURE_EDITION",
+      "Hex": "0x00000197",
+      "Dec": 407,
+      "Meaning": "Windows Server Datacenter: Azure Edition"
     }
   ]
 }
