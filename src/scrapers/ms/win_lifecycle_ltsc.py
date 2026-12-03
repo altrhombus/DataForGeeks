@@ -6,7 +6,9 @@ from src.scrapers.base import BaseScraper
 from src.utils.scraper_helpers import deduplicate_sorted
 
 _WIN10_URL = "https://learn.microsoft.com/en-us/windows/release-health/release-information"
-_WIN11_URL = "https://learn.microsoft.com/en-us/windows/release-health/windows11-release-information"
+_WIN11_URL = (
+    "https://learn.microsoft.com/en-us/windows/release-health/windows11-release-information"
+)
 
 
 class WinLifecycleLtscScraper(BaseScraper):

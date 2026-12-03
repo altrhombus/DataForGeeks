@@ -10,7 +10,9 @@ from src.utils.scraper_helpers import deduplicate_sorted, iter_versioned_tables,
 
 logger = logging.getLogger(__name__)
 
-_SOURCE_URL = "https://learn.microsoft.com/en-us/exchange/new-features/build-numbers-and-release-dates"
+_SOURCE_URL = (
+    "https://learn.microsoft.com/en-us/exchange/new-features/build-numbers-and-release-dates"
+)
 
 # Heading: "Exchange Server SE", "Exchange Server 2019"
 _VERSION_HEADING_RE = re.compile(r"Exchange\s+Server\s+(SE|\d{4})", re.IGNORECASE)
@@ -43,10 +45,10 @@ class ExchangeBuildNumbersScraper(BaseScraper):
                 if len(cells) < 4:
                     continue
 
-                product_name = cells[0].get_text(strip=True)   # col 0: Product name
-                date_raw = cells[1].get_text(strip=True)        # col 1: Release date
-                build = cells[2].get_text(strip=True)           # col 2: Build number (short)
-                build_long = cells[3].get_text(strip=True)      # col 3: Build number (long)
+                product_name = cells[0].get_text(strip=True)  # col 0: Product name
+                date_raw = cells[1].get_text(strip=True)  # col 1: Release date
+                build = cells[2].get_text(strip=True)  # col 2: Build number (short)
+                build_long = cells[3].get_text(strip=True)  # col 3: Build number (long)
 
                 if not product_name or not build:
                     continue
@@ -74,7 +76,13 @@ class ExchangeBuildNumbersScraper(BaseScraper):
                 )
 
         if not records:
-            raise StructureChangedError("No Exchange build entries parsed — page structure may have changed")
+            raise StructureChangedError(
+                "No Exchange build entries parsed — page structure may have changed"
+            )
 
-        unique = deduplicate_sorted(records, sort_key=lambda r: (r.exchange_version, r.release_date, r.build), key_fn=lambda r: (r.build, r.release_date))
+        unique = deduplicate_sorted(
+            records,
+            sort_key=lambda r: (r.exchange_version, r.release_date, r.build),
+            key_fn=lambda r: (r.build, r.release_date),
+        )
         return [r.model_dump() for r in unique]

@@ -5,7 +5,9 @@ from src.models.ms.win_sku import WinSku
 from src.scrapers.base import BaseScraper
 from src.utils.scraper_helpers import deduplicate_sorted
 
-_SOURCE_URL = "https://learn.microsoft.com/en-us/windows/win32/api/sysinfoapi/nf-sysinfoapi-getproductinfo"
+_SOURCE_URL = (
+    "https://learn.microsoft.com/en-us/windows/win32/api/sysinfoapi/nf-sysinfoapi-getproductinfo"
+)
 
 # Each product type uses a definition-list structure inside a table cell:
 #   <dt><b>PRODUCT_NAME</b></dt>  <dt>0xHEXVALUE</dt>  </dl></td>  <td ...>Description</td>
@@ -47,7 +49,9 @@ class WinSkuScraper(BaseScraper):
             )
 
         if not records:
-            raise StructureChangedError("No OS SKU entries parsed — page structure may have changed")
+            raise StructureChangedError(
+                "No OS SKU entries parsed — page structure may have changed"
+            )
 
         unique = deduplicate_sorted(records, sort_key=lambda r: r.dec, key_fn=lambda r: r.value)
         return [r.model_dump() for r in unique]

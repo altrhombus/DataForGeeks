@@ -325,7 +325,10 @@ def test_normalize_ms_url_absolute():
 
 
 def test_normalize_ms_url_relative():
-    assert normalize_ms_url("/en-us/topic/kb12345") == "https://support.microsoft.com/en-us/topic/kb12345"
+    assert (
+        normalize_ms_url("/en-us/topic/kb12345")
+        == "https://support.microsoft.com/en-us/topic/kb12345"
+    )
 
 
 def test_normalize_ms_url_empty_returns_none():

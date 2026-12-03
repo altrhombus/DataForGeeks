@@ -26,8 +26,8 @@ def _parse_apple_page(html: str) -> list[IosRelease]:
         cells = row.find_all("td")
         if len(cells) < 3:
             continue
-        name = cells[0].get_text(separator=" ", strip=True)   # col 0: OS name + version
-        date_text = cells[2].get_text(strip=True)              # col 2: release date (col 1 is CVE links)
+        name = cells[0].get_text(separator=" ", strip=True)  # col 0: OS name + version
+        date_text = cells[2].get_text(strip=True)  # col 2: release date (col 1 is CVE links)
         release_date = parse_date(date_text)
         if not release_date:
             logger.warning("Skipping row: could not parse date %r", date_text)
@@ -37,18 +37,22 @@ def _parse_apple_page(html: str) -> list[IosRelease]:
         if combined:
             ios_ver = combined.group(1)
             ipad_ver = combined.group(2)
-            records.append(IosRelease(
-                product="iOS",
-                version=ios_ver,
-                major_version=int(ios_ver.partition(".")[0] or 0),
-                release_date=release_date,
-            ))
-            records.append(IosRelease(
-                product="iPadOS",
-                version=ipad_ver,
-                major_version=int(ipad_ver.partition(".")[0] or 0),
-                release_date=release_date,
-            ))
+            records.append(
+                IosRelease(
+                    product="iOS",
+                    version=ios_ver,
+                    major_version=int(ios_ver.partition(".")[0] or 0),
+                    release_date=release_date,
+                )
+            )
+            records.append(
+                IosRelease(
+                    product="iPadOS",
+                    version=ipad_ver,
+                    major_version=int(ipad_ver.partition(".")[0] or 0),
+                    release_date=release_date,
+                )
+            )
             continue
 
         m = _IOS_IPAD_RE.match(name)
@@ -58,12 +62,14 @@ def _parse_apple_page(html: str) -> list[IosRelease]:
         # Normalise capitalisation
         product = "iOS" if product.lower() == "ios" else "iPadOS"
         version = m.group(2)
-        records.append(IosRelease(
-            product=product,
-            version=version,
-            major_version=int(version.partition(".")[0] or 0),
-            release_date=release_date,
-        ))
+        records.append(
+            IosRelease(
+                product=product,
+                version=version,
+                major_version=int(version.partition(".")[0] or 0),
+                release_date=release_date,
+            )
+        )
     return records
 
 
@@ -80,7 +86,13 @@ class IosReleasesScraper(BaseScraper):
         records.extend(_parse_apple_page(pages[_ARCHIVE_URL]))
 
         if not records:
-            raise StructureChangedError("No iOS/iPadOS release entries parsed — page structure may have changed")
+            raise StructureChangedError(
+                "No iOS/iPadOS release entries parsed — page structure may have changed"
+            )
 
-        unique = deduplicate_sorted(records, sort_key=lambda r: (r.release_date, r.product, r.version), key_fn=lambda r: (r.product, r.version, r.release_date))
+        unique = deduplicate_sorted(
+            records,
+            sort_key=lambda r: (r.release_date, r.product, r.version),
+            key_fn=lambda r: (r.product, r.version, r.release_date),
+        )
         return [r.model_dump() for r in unique]

@@ -24,6 +24,7 @@ FIXTURES = Path(__file__).parent / "fixtures" / "ms"
 
 # ── Fixtures ──────────────────────────────────────────────────────────────────
 
+
 @pytest.fixture(scope="module")
 def sql_html() -> str:
     return (FIXTURES / "sql_buildnumbers.html").read_text(encoding="utf-8")
@@ -76,7 +77,16 @@ def edge_pages(edge_html, edge_archive_html) -> dict[str, str]:
 
 # ── SQL Server build numbers ───────────────────────────────────────────────────
 
-_SQL_KEYS = {"sql_version", "major_version", "build", "service_pack", "update_type", "kb_article", "release_date", "article_url"}
+_SQL_KEYS = {
+    "sql_version",
+    "major_version",
+    "build",
+    "service_pack",
+    "update_type",
+    "kb_article",
+    "release_date",
+    "article_url",
+}
 
 
 class TestSqlBuildNumbers:

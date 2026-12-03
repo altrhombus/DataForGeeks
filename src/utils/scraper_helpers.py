@@ -47,7 +47,7 @@ def parse_date(raw: str, *, formats: list[str] | None = None) -> str | None:
     raw = raw.strip()
     if not raw:
         return None
-    for fmt in (formats or _DATE_FORMATS):
+    for fmt in formats or _DATE_FORMATS:
         try:
             return dt.strptime(raw, fmt).strftime("%Y-%m-%d")
         except ValueError:

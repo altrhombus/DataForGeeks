@@ -37,7 +37,10 @@ def _parse_lifecycle_page(html: str, product_label: str) -> list[DotnetLifecycle
 
         # Find column indices
         version_idx = next((i for i, h in enumerate(header) if "version" in h), None)
-        start_idx = next((i for i, h in enumerate(header) if "start" in h or ("date" in h and "end" not in h)), None)
+        start_idx = next(
+            (i for i, h in enumerate(header) if "start" in h or ("date" in h and "end" not in h)),
+            None,
+        )
         end_idx = next((i for i, h in enumerate(header) if "end" in h or "retire" in h), None)
 
         if version_idx is None or start_idx is None:
@@ -58,7 +61,11 @@ def _parse_lifecycle_page(html: str, product_label: str) -> list[DotnetLifecycle
                 continue
 
             start_raw = cells[start_idx].get_text(strip=True) if start_idx < len(cells) else ""
-            end_raw = cells[end_idx].get_text(strip=True) if end_idx is not None and end_idx < len(cells) else ""
+            end_raw = (
+                cells[end_idx].get_text(strip=True)
+                if end_idx is not None and end_idx < len(cells)
+                else ""
+            )
 
             release_date = _parse_date(start_raw)
             if not release_date:
@@ -92,7 +99,9 @@ class DotnetLifecycleScraper(BaseScraper):
         records.extend(_parse_lifecycle_page(pages[_DOTNET_URL], ".NET"))
 
         if not records:
-            raise StructureChangedError("No .NET lifecycle entries parsed — page structure may have changed")
+            raise StructureChangedError(
+                "No .NET lifecycle entries parsed — page structure may have changed"
+            )
 
         unique = deduplicate_sorted(records, sort_key=lambda r: (r.product, r.version))
         return [r.model_dump() for r in unique]

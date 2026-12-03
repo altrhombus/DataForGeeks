@@ -7,7 +7,9 @@ from src.models.ms.asr_guid import AsrGuid
 from src.scrapers.base import BaseScraper
 from src.utils.scraper_helpers import deduplicate_sorted
 
-_SOURCE_URL = "https://learn.microsoft.com/en-us/defender-endpoint/attack-surface-reduction-rules-reference"
+_SOURCE_URL = (
+    "https://learn.microsoft.com/en-us/defender-endpoint/attack-surface-reduction-rules-reference"
+)
 
 _UUID_RE = re.compile(
     r"[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}",
@@ -40,7 +42,9 @@ class AsrGuidsScraper(BaseScraper):
                 records.append(AsrGuid(asr_name=rule_name, asr_guid=guid))
 
         if not records:
-            raise StructureChangedError("No ASR GUID entries parsed — page structure may have changed")
+            raise StructureChangedError(
+                "No ASR GUID entries parsed — page structure may have changed"
+            )
 
         unique = deduplicate_sorted(records, sort_key=lambda r: r.asr_guid)
         return [r.model_dump() for r in unique]

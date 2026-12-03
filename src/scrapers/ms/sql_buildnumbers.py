@@ -51,11 +51,11 @@ class SqlBuildNumbersScraper(BaseScraper):
                 if len(cells) < 5:
                     continue
 
-                build_raw = cells[0].get_text(strip=True)   # col 0: Build number
-                sp_raw = cells[1].get_text(strip=True)      # col 1: Service pack label
+                build_raw = cells[0].get_text(strip=True)  # col 0: Build number
+                sp_raw = cells[1].get_text(strip=True)  # col 1: Service pack label
                 update_raw = cells[2].get_text(strip=True)  # col 2: Update type (CU, GDR, RTM)
-                kb_cell = cells[3]                          # col 3: KB article number + href
-                date_raw = cells[4].get_text(strip=True)    # col 4: Release date
+                kb_cell = cells[3]  # col 3: KB article number + href
+                date_raw = cells[4].get_text(strip=True)  # col 4: Release date
 
                 # Build must look like a version number
                 if not re.match(r"\d+\.\d+", build_raw):
@@ -102,7 +102,13 @@ class SqlBuildNumbersScraper(BaseScraper):
                 )
 
         if not records:
-            raise StructureChangedError("No SQL Server build entries parsed — page structure may have changed")
+            raise StructureChangedError(
+                "No SQL Server build entries parsed — page structure may have changed"
+            )
 
-        unique = deduplicate_sorted(records, sort_key=lambda r: (r.major_version, r.release_date, r.build), key_fn=lambda r: (r.build, r.release_date))
+        unique = deduplicate_sorted(
+            records,
+            sort_key=lambda r: (r.major_version, r.release_date, r.build),
+            key_fn=lambda r: (r.build, r.release_date),
+        )
         return [r.model_dump() for r in unique]

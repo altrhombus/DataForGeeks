@@ -63,18 +63,22 @@ class UbuntuReleasesScraper(BaseScraper):
             codename = entry["title"]
             if codename.startswith("The "):
                 codename = codename[4:]
-            records.append(UbuntuRelease(
-                version=version,
-                codename=codename,
-                series=entry["name"],
-                release_date=release_date,
-                status=entry["status"],
-                is_lts=lts,
-                standard_support_end=standard_support_end,
-                esm_support_end=esm_support_end,
-            ))
+            records.append(
+                UbuntuRelease(
+                    version=version,
+                    codename=codename,
+                    series=entry["name"],
+                    release_date=release_date,
+                    status=entry["status"],
+                    is_lts=lts,
+                    standard_support_end=standard_support_end,
+                    esm_support_end=esm_support_end,
+                )
+            )
 
         if not records:
-            raise StructureChangedError("No Ubuntu release entries parsed — API response may have changed")
+            raise StructureChangedError(
+                "No Ubuntu release entries parsed — API response may have changed"
+            )
 
         return [r.model_dump() for r in sorted(records, key=lambda x: x.release_date, reverse=True)]

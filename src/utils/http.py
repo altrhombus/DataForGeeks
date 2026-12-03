@@ -9,8 +9,7 @@ logger = logging.getLogger(__name__)
 
 _HEADERS = {
     "User-Agent": (
-        "Mozilla/5.0 (compatible; DataForGeeks/2.0; "
-        "+https://github.com/altrhombus/DataForGeeks)"
+        "Mozilla/5.0 (compatible; DataForGeeks/2.0; +https://github.com/altrhombus/DataForGeeks)"
     )
 }
 _TIMEOUT = 30
@@ -40,10 +39,19 @@ def get_html(url: str) -> str:
                 return response.text
             except (httpx.TransportError, httpx.HTTPStatusError) as exc:
                 last_exc = exc
-                if isinstance(exc, httpx.HTTPStatusError) and exc.response.status_code not in _RETRYABLE_STATUSES:
+                if (
+                    isinstance(exc, httpx.HTTPStatusError)
+                    and exc.response.status_code not in _RETRYABLE_STATUSES
+                ):
                     raise
                 if attempt < _MAX_ATTEMPTS - 1:
                     delay = 2**attempt
-                    logger.warning("Attempt %d failed for %s (%s) — retrying in %ds", attempt + 1, url, exc, delay)
+                    logger.warning(
+                        "Attempt %d failed for %s (%s) — retrying in %ds",
+                        attempt + 1,
+                        url,
+                        exc,
+                        delay,
+                    )
                     time.sleep(delay)
     raise last_exc  # type: ignore[misc]
