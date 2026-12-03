@@ -1,0 +1,6 @@
+# Bulk mechanical changes to skip in `git blame`.
+# GitHub's blame view applies this file automatically. Locally, run once:
+#   git config blame.ignoreRevsFile .git-blame-ignore-revs
+
+# Apply ruff format to the codebase (#451)
+cbb5360de4974964024e136e68a6934de5aa98af
