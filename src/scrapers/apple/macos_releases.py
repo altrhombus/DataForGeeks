@@ -24,8 +24,8 @@ def _parse_apple_page(html: str) -> list[MacOsRelease]:
         cells = row.find_all("td")
         if len(cells) < 3:
             continue
-        name = cells[0].get_text(separator=" ", strip=True)   # col 0: OS name + version
-        date_text = cells[2].get_text(strip=True)              # col 2: release date (col 1 is CVE links)
+        name = cells[0].get_text(separator=" ", strip=True)  # col 0: OS name + version
+        date_text = cells[2].get_text(strip=True)  # col 2: release date (col 1 is CVE links)
         m = _MACOS_RE.match(name)
         if not m:
             continue
@@ -36,12 +36,14 @@ def _parse_apple_page(html: str) -> list[MacOsRelease]:
             logger.warning("Skipping row: could not parse date %r", date_text)
             continue
         major_version = int(version.partition(".")[0] or 0)
-        records.append(MacOsRelease(
-            os_name=os_name,
-            version=version,
-            major_version=major_version,
-            release_date=release_date,
-        ))
+        records.append(
+            MacOsRelease(
+                os_name=os_name,
+                version=version,
+                major_version=major_version,
+                release_date=release_date,
+            )
+        )
     return records
 
 
@@ -58,7 +60,13 @@ class MacOsReleasesScraper(BaseScraper):
         records.extend(_parse_apple_page(pages[_ARCHIVE_URL]))
 
         if not records:
-            raise StructureChangedError("No macOS release entries parsed — page structure may have changed")
+            raise StructureChangedError(
+                "No macOS release entries parsed — page structure may have changed"
+            )
 
-        unique = deduplicate_sorted(records, sort_key=lambda r: (r.release_date, r.version), key_fn=lambda r: (r.version, r.release_date))
+        unique = deduplicate_sorted(
+            records,
+            sort_key=lambda r: (r.release_date, r.version),
+            key_fn=lambda r: (r.version, r.release_date),
+        )
         return [r.model_dump() for r in unique]

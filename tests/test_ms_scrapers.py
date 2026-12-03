@@ -37,6 +37,7 @@ DATE_RE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 # Fixture helpers
 # ---------------------------------------------------------------------------
 
+
 @pytest.fixture(scope="module")
 def win_releases_pages():
     return {
@@ -83,6 +84,7 @@ def lifecycle_server_pages():
 # WinReleasesScraper
 # ---------------------------------------------------------------------------
 
+
 class TestWinReleasesScraper:
     def test_returns_records(self, win_releases_pages):
         records = WinReleasesScraper().parse(win_releases_pages)
@@ -90,7 +92,13 @@ class TestWinReleasesScraper:
 
     def test_record_keys(self, win_releases_pages):
         records = WinReleasesScraper().parse(win_releases_pages)
-        assert set(records[0].keys()) == {"os_type", "major_version", "windows_version", "os_build", "full_version"}
+        assert set(records[0].keys()) == {
+            "os_type",
+            "major_version",
+            "windows_version",
+            "os_build",
+            "full_version",
+        }
 
     def test_full_version_prefix(self, win_releases_pages):
         for r in WinReleasesScraper().parse(win_releases_pages):
@@ -125,6 +133,7 @@ class TestWinReleasesScraper:
 # WinLifecycleClientScraper
 # ---------------------------------------------------------------------------
 
+
 class TestWinLifecycleClientScraper:
     def test_returns_records(self, lifecycle_client_pages):
         records = WinLifecycleClientScraper().parse(lifecycle_client_pages)
@@ -154,6 +163,7 @@ class TestWinLifecycleClientScraper:
 # WinLifecycleLtscScraper
 # ---------------------------------------------------------------------------
 
+
 class TestWinLifecycleLtscScraper:
     def test_returns_records(self, lifecycle_ltsc_pages):
         records = WinLifecycleLtscScraper().parse(lifecycle_ltsc_pages)
@@ -162,8 +172,12 @@ class TestWinLifecycleLtscScraper:
     def test_record_keys(self, lifecycle_ltsc_pages):
         records = WinLifecycleLtscScraper().parse(lifecycle_ltsc_pages)
         assert set(records[0].keys()) == {
-            "version", "servicing_option", "build", "start_date",
-            "mainstream_end_date", "extended_end_date",
+            "version",
+            "servicing_option",
+            "build",
+            "start_date",
+            "mainstream_end_date",
+            "extended_end_date",
         }
 
     def test_versions_include_ltsc(self, lifecycle_ltsc_pages):
@@ -195,6 +209,7 @@ class TestWinLifecycleLtscScraper:
 # WinLifecycleServerScraper
 # ---------------------------------------------------------------------------
 
+
 class TestWinLifecycleServerScraper:
     def test_returns_records(self, lifecycle_server_pages):
         records = WinLifecycleServerScraper().parse(lifecycle_server_pages)
@@ -203,7 +218,11 @@ class TestWinLifecycleServerScraper:
     def test_record_keys(self, lifecycle_server_pages):
         records = WinLifecycleServerScraper().parse(lifecycle_server_pages)
         assert set(records[0].keys()) == {
-            "version", "tier", "start_date", "mainstream_end_date", "extended_end_date",
+            "version",
+            "tier",
+            "start_date",
+            "mainstream_end_date",
+            "extended_end_date",
         }
 
     def test_dates_are_iso(self, lifecycle_server_pages):
@@ -230,6 +249,7 @@ class TestWinLifecycleServerScraper:
 # ---------------------------------------------------------------------------
 # WinSkuScraper
 # ---------------------------------------------------------------------------
+
 
 class TestWinSkuScraper:
     def test_returns_records(self):
@@ -258,32 +278,51 @@ class TestWinSkuScraper:
 # M365BuildNumbersScraper
 # ---------------------------------------------------------------------------
 
+
 class TestM365BuildNumbersScraper:
     def test_returns_records(self):
-        records = M365BuildNumbersScraper().parse({M365_URL: (F / "m365_update_history.html").read_text()})
+        records = M365BuildNumbersScraper().parse(
+            {M365_URL: (F / "m365_update_history.html").read_text()}
+        )
         assert len(records) >= 100
 
     def test_record_keys(self):
-        records = M365BuildNumbersScraper().parse({M365_URL: (F / "m365_update_history.html").read_text()})
-        assert set(records[0].keys()) == {"release_date", "channel", "build", "version", "full_build"}
+        records = M365BuildNumbersScraper().parse(
+            {M365_URL: (F / "m365_update_history.html").read_text()}
+        )
+        assert set(records[0].keys()) == {
+            "release_date",
+            "channel",
+            "build",
+            "version",
+            "full_build",
+        }
 
     def test_channels_present(self):
-        records = M365BuildNumbersScraper().parse({M365_URL: (F / "m365_update_history.html").read_text()})
+        records = M365BuildNumbersScraper().parse(
+            {M365_URL: (F / "m365_update_history.html").read_text()}
+        )
         channels = {r["channel"] for r in records}
         assert "Current" in channels
         assert "Monthly Enterprise" in channels
 
     def test_full_build_prefix(self):
-        for r in M365BuildNumbersScraper().parse({M365_URL: (F / "m365_update_history.html").read_text()}):
+        for r in M365BuildNumbersScraper().parse(
+            {M365_URL: (F / "m365_update_history.html").read_text()}
+        ):
             assert r["full_build"].startswith("16.0.")
             assert r["full_build"] == f"16.0.{r['build']}"
 
     def test_dates_are_iso(self):
-        for r in M365BuildNumbersScraper().parse({M365_URL: (F / "m365_update_history.html").read_text()}):
+        for r in M365BuildNumbersScraper().parse(
+            {M365_URL: (F / "m365_update_history.html").read_text()}
+        ):
             assert DATE_RE.match(r["release_date"]), f"Bad date: {r['release_date']}"
 
     def test_sorted_descending_by_date(self):
-        records = M365BuildNumbersScraper().parse({M365_URL: (F / "m365_update_history.html").read_text()})
+        records = M365BuildNumbersScraper().parse(
+            {M365_URL: (F / "m365_update_history.html").read_text()}
+        )
         dates = [r["release_date"] for r in records]
         assert dates == sorted(dates, reverse=True)
 
@@ -291,6 +330,7 @@ class TestM365BuildNumbersScraper:
 # ---------------------------------------------------------------------------
 # AsrGuidsScraper
 # ---------------------------------------------------------------------------
+
 
 class TestAsrGuidsScraper:
     def test_returns_records(self):
@@ -327,6 +367,7 @@ class TestAsrGuidsScraper:
 # ChassisTypesScraper
 # ---------------------------------------------------------------------------
 
+
 class TestChassisTypesScraper:
     def test_returns_records(self):
         records = ChassisTypesScraper().parse({CHASSIS_URL: (F / "chassis_types.html").read_text()})
@@ -346,13 +387,19 @@ class TestChassisTypesScraper:
         assert nums == sorted(nums)
 
     def test_common_types_present(self):
-        values = {r["value"] for r in ChassisTypesScraper().parse({CHASSIS_URL: (F / "chassis_types.html").read_text()})}
+        values = {
+            r["value"]
+            for r in ChassisTypesScraper().parse(
+                {CHASSIS_URL: (F / "chassis_types.html").read_text()}
+            )
+        }
         assert "Notebook" in values or any("notebook" in v.lower() for v in values)
 
 
 # ---------------------------------------------------------------------------
 # LocalesScraper
 # ---------------------------------------------------------------------------
+
 
 class TestLocalesScraper:
     def test_returns_records(self):
@@ -384,22 +431,31 @@ class TestLocalesScraper:
 # BitlockerVolumeTypesScraper
 # ---------------------------------------------------------------------------
 
+
 class TestBitlockerVolumeTypesScraper:
     def test_returns_records(self):
-        records = BitlockerVolumeTypesScraper().parse({BL_URL: (F / "bitlocker_recovery_key.html").read_text()})
+        records = BitlockerVolumeTypesScraper().parse(
+            {BL_URL: (F / "bitlocker_recovery_key.html").read_text()}
+        )
         assert len(records) >= 2
 
     def test_record_keys(self):
-        records = BitlockerVolumeTypesScraper().parse({BL_URL: (F / "bitlocker_recovery_key.html").read_text()})
+        records = BitlockerVolumeTypesScraper().parse(
+            {BL_URL: (F / "bitlocker_recovery_key.html").read_text()}
+        )
         assert set(records[0].keys()) == {"volume_type_enum", "description"}
 
     def test_os_volume_present(self):
-        records = BitlockerVolumeTypesScraper().parse({BL_URL: (F / "bitlocker_recovery_key.html").read_text()})
+        records = BitlockerVolumeTypesScraper().parse(
+            {BL_URL: (F / "bitlocker_recovery_key.html").read_text()}
+        )
         descriptions = {r["description"] for r in records}
         assert "operatingSystemVolume" in descriptions
 
     def test_sorted_by_enum(self):
-        records = BitlockerVolumeTypesScraper().parse({BL_URL: (F / "bitlocker_recovery_key.html").read_text()})
+        records = BitlockerVolumeTypesScraper().parse(
+            {BL_URL: (F / "bitlocker_recovery_key.html").read_text()}
+        )
         enums = [r["volume_type_enum"] for r in records]
         assert enums == sorted(enums)
 

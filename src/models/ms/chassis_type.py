@@ -5,4 +5,4 @@ class ChassisType(BaseModel):
     model_config = ConfigDict(frozen=True)
 
     value: str  # e.g. "Notebook", "Desktop"
-    number: int # integer value returned by WMI
+    number: int  # integer value returned by WMI

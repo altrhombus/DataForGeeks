@@ -11,7 +11,9 @@ from src.utils.scraper_helpers import deduplicate_sorted, parse_date
 logger = logging.getLogger(__name__)
 
 _SOURCE_URL = "https://learn.microsoft.com/en-us/deployedge/microsoft-edge-relnote-stable-channel"
-_ARCHIVE_URL = "https://learn.microsoft.com/en-us/deployedge/microsoft-edge-relnote-archive-stable-channel"
+_ARCHIVE_URL = (
+    "https://learn.microsoft.com/en-us/deployedge/microsoft-edge-relnote-archive-stable-channel"
+)
 
 # "## Version 148.0.3967.54: May 07, 2026 (Stable)"
 _VERSION_HEADING_RE = re.compile(
@@ -52,7 +54,13 @@ class EdgeReleasesScraper(BaseScraper):
         records.extend(_parse_edge_page(pages[_ARCHIVE_URL]))
 
         if not records:
-            raise StructureChangedError("No Edge release entries parsed — page structure may have changed")
+            raise StructureChangedError(
+                "No Edge release entries parsed — page structure may have changed"
+            )
 
-        unique = deduplicate_sorted(records, sort_key=lambda r: (r.release_date, r.version), key_fn=lambda r: (r.version, r.release_date))
+        unique = deduplicate_sorted(
+            records,
+            sort_key=lambda r: (r.release_date, r.version),
+            key_fn=lambda r: (r.version, r.release_date),
+        )
         return [r.model_dump() for r in unique]

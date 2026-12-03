@@ -56,7 +56,11 @@ class WinLifecycleClientScraper(BaseScraper):
                 )
 
         if not records:
-            raise StructureChangedError("No lifecycle entries parsed — page structure may have changed")
+            raise StructureChangedError(
+                "No lifecycle entries parsed — page structure may have changed"
+            )
 
-        unique = deduplicate_sorted(records, sort_key=lambda r: r.version, key_fn=lambda r: (r.version, r.sku))
+        unique = deduplicate_sorted(
+            records, sort_key=lambda r: r.version, key_fn=lambda r: (r.version, r.sku)
+        )
         return [r.model_dump() for r in unique]

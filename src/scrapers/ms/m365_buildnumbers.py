@@ -8,7 +8,9 @@ from src.models.ms.m365_build import M365Build
 from src.scrapers.base import BaseScraper
 from src.utils.scraper_helpers import deduplicate_sorted
 
-_SOURCE_URL = "https://learn.microsoft.com/en-us/officeupdates/update-history-microsoft365-apps-by-date"
+_SOURCE_URL = (
+    "https://learn.microsoft.com/en-us/officeupdates/update-history-microsoft365-apps-by-date"
+)
 
 _VERSION_BUILD_RE = re.compile(r"Version\s+(\S+)\s+\(Build\s+([^)]+)\)", re.IGNORECASE)
 
@@ -59,7 +61,9 @@ class M365BuildNumbersScraper(BaseScraper):
             date_text = re.sub(r"\s+", " ", date_text).strip()
 
             try:
-                release_date = datetime.strptime(f"{date_text} {year}", "%B %d %Y").strftime("%Y-%m-%d")
+                release_date = datetime.strptime(f"{date_text} {year}", "%B %d %Y").strftime(
+                    "%Y-%m-%d"
+                )
             except ValueError:
                 continue
 
@@ -79,9 +83,16 @@ class M365BuildNumbersScraper(BaseScraper):
                     )
 
         if not records:
-            raise StructureChangedError("No M365 release entries parsed — page structure may have changed")
+            raise StructureChangedError(
+                "No M365 release entries parsed — page structure may have changed"
+            )
 
-        unique = deduplicate_sorted(records, sort_key=lambda r: r.release_date, key_fn=lambda r: (r.release_date, r.channel, r.build), reverse=True)
+        unique = deduplicate_sorted(
+            records,
+            sort_key=lambda r: r.release_date,
+            key_fn=lambda r: (r.release_date, r.channel, r.build),
+            reverse=True,
+        )
         return [r.model_dump() for r in unique]
 
 

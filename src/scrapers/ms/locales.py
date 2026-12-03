@@ -50,7 +50,9 @@ class LocalesScraper(BaseScraper):
             )
 
         if not records:
-            raise StructureChangedError("No locale entries parsed — page structure may have changed")
+            raise StructureChangedError(
+                "No locale entries parsed — page structure may have changed"
+            )
 
         unique = deduplicate_sorted(records, sort_key=lambda r: r.lang_code)
         return [r.model_dump() for r in unique]

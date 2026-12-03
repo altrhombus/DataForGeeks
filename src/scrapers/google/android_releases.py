@@ -71,9 +71,11 @@ class AndroidReleasesScraper(BaseScraper):
                 api_level = int(single_m.group(2))
                 release_date = _earliest_revision_date(_h4s_until_next_h2(h2))
                 if release_date:
-                    records.append(AndroidRelease(
-                        version=version, api_level=api_level, release_date=release_date
-                    ))
+                    records.append(
+                        AndroidRelease(
+                            version=version, api_level=api_level, release_date=release_date
+                        )
+                    )
                 continue
 
             # Multiple API levels: "Android 12 (API levels 31, 32)"
@@ -96,11 +98,15 @@ class AndroidReleasesScraper(BaseScraper):
                         continue
                     release_date = _earliest_revision_date(dd.find_all("h4", class_="showalways"))
                     if release_date:
-                        records.append(AndroidRelease(
-                            version=version, api_level=api_level, release_date=release_date
-                        ))
+                        records.append(
+                            AndroidRelease(
+                                version=version, api_level=api_level, release_date=release_date
+                            )
+                        )
 
         if not records:
-            raise StructureChangedError("No Android release entries parsed — page structure may have changed")
+            raise StructureChangedError(
+                "No Android release entries parsed — page structure may have changed"
+            )
 
         return [r.model_dump() for r in sorted(records, key=lambda x: x.api_level, reverse=True)]

@@ -6,7 +6,9 @@ from src.scrapers.base import BaseScraper
 from src.utils.scraper_helpers import deduplicate_sorted
 
 _WIN10_URL = "https://learn.microsoft.com/en-us/windows/release-health/release-information"
-_WIN11_URL = "https://learn.microsoft.com/en-us/windows/release-health/windows11-release-information"
+_WIN11_URL = (
+    "https://learn.microsoft.com/en-us/windows/release-health/windows11-release-information"
+)
 
 # Matches: <strong>Version 22H2 (OS Build 22621)</strong>
 _VERSION_RE = re.compile(
@@ -38,7 +40,9 @@ class WinReleasesScraper(BaseScraper):
                 )
 
         if not records:
-            raise StructureChangedError("No release entries parsed — page structure may have changed")
+            raise StructureChangedError(
+                "No release entries parsed — page structure may have changed"
+            )
 
         unique = deduplicate_sorted(records, sort_key=lambda r: r.os_build)
         return [r.model_dump() for r in unique]

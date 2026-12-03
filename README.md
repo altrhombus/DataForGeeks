@@ -86,7 +86,10 @@ curl -s https://raw.githubusercontent.com/altrhombus/DataForGeeks/main/content/m
 
 ```python
 import httpx
-data = httpx.get("https://raw.githubusercontent.com/altrhombus/DataForGeeks/main/content/ms/win/buildnumbers.json").json()
+
+data = httpx.get(
+    "https://raw.githubusercontent.com/altrhombus/DataForGeeks/main/content/ms/win/buildnumbers.json"
+).json()
 records = data["data"]
 ```
 

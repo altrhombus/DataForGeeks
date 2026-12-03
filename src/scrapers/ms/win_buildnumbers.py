@@ -99,17 +99,39 @@ class WinBuildNumbersScraper(BaseScraper):
 
     dataset = "ms/win/buildnumbers"
     dataset_name = "windows-update-history"
-    sources = [_WIN10_URL, _WIN11_URL, _SERVER2016_URL, _SERVER2019_URL, _SERVER2022_URL, _SERVER2025_URL, _HOTPATCH_URL]
+    sources = [
+        _WIN10_URL,
+        _WIN11_URL,
+        _SERVER2016_URL,
+        _SERVER2019_URL,
+        _SERVER2022_URL,
+        _SERVER2025_URL,
+        _HOTPATCH_URL,
+    ]
 
     def parse(self, pages: dict[str, str]) -> list[dict]:
         records: list[WinBuildNumber] = []
 
         records.extend(_parse_standard_page(pages[_WIN10_URL], os_type="client", fixed_major=10))
         records.extend(_parse_standard_page(pages[_WIN11_URL], os_type="client", fixed_major=11))
-        records.extend(_parse_standard_page(pages[_SERVER2016_URL], os_type="server", fixed_major=None, category_filter="1607"))
-        records.extend(_parse_standard_page(pages[_SERVER2019_URL], os_type="server", fixed_major=None, category_filter="1809"))
-        records.extend(_parse_standard_page(pages[_SERVER2022_URL], os_type="server", fixed_major=None))
-        records.extend(_parse_standard_page(pages[_SERVER2025_URL], os_type="server", fixed_major=None, category_filter="2025"))
+        records.extend(
+            _parse_standard_page(
+                pages[_SERVER2016_URL], os_type="server", fixed_major=None, category_filter="1607"
+            )
+        )
+        records.extend(
+            _parse_standard_page(
+                pages[_SERVER2019_URL], os_type="server", fixed_major=None, category_filter="1809"
+            )
+        )
+        records.extend(
+            _parse_standard_page(pages[_SERVER2022_URL], os_type="server", fixed_major=None)
+        )
+        records.extend(
+            _parse_standard_page(
+                pages[_SERVER2025_URL], os_type="server", fixed_major=None, category_filter="2025"
+            )
+        )
         records.extend(_parse_hotpatch_page(pages[_HOTPATCH_URL]))
 
         if not records:
@@ -120,7 +142,11 @@ class WinBuildNumbersScraper(BaseScraper):
         # Dedup: one record per (full_version, os_type). Sort ascending by (release_date, build)
         # so the earliest occurrence wins — the first release of any base build is always from
         # the nav section that introduced it, giving the correct windows_version label.
-        unique = deduplicate_sorted(records, sort_key=lambda r: (r.release_date, r.build), key_fn=lambda r: (r.full_version, r.os_type))
+        unique = deduplicate_sorted(
+            records,
+            sort_key=lambda r: (r.release_date, r.build),
+            key_fn=lambda r: (r.full_version, r.os_type),
+        )
 
         unique = [r for r in unique if r.full_version not in _SERVER_ONLY_BUILDS]
 
@@ -302,7 +328,9 @@ def _parse_hotpatch_page(html: str) -> list[WinBuildNumber]:
 
             release_date = parse_date(pd.group(1).strip())
             if not release_date:
-                logger.warning("Skipping hotpatch row: could not parse date %r", pd.group(1).strip())
+                logger.warning(
+                    "Skipping hotpatch row: could not parse date %r", pd.group(1).strip()
+                )
                 continue
 
             kb_article = pd.group(2).upper()

@@ -34,6 +34,7 @@ FIXTURES = Path(__file__).parent / "fixtures"
 
 # ── Fixtures ──────────────────────────────────────────────────────────────────
 
+
 @pytest.fixture(scope="module")
 def ubuntu_json() -> str:
     return (FIXTURES / "linux/ubuntu_releases.json").read_text(encoding="utf-8")
@@ -76,8 +77,16 @@ def android_pages(android_html) -> dict[str, str]:
 
 # ── Ubuntu releases ───────────────────────────────────────────────────────────
 
-_UBUNTU_KEYS = {"version", "codename", "series", "release_date", "status", "is_lts",
-                "standard_support_end", "esm_support_end"}
+_UBUNTU_KEYS = {
+    "version",
+    "codename",
+    "series",
+    "release_date",
+    "status",
+    "is_lts",
+    "standard_support_end",
+    "esm_support_end",
+}
 
 
 class TestUbuntuReleases:
@@ -270,6 +279,7 @@ _EMPTY_HTML = "<html><body></body></html>"
 class TestValueErrorGuards:
     def test_ubuntu_raises_on_empty_entries(self):
         import json
+
         with pytest.raises(StructureChangedError, match="API response may have changed"):
             UbuntuReleasesScraper().parse({UBUNTU_URL: json.dumps({"entries": []})})
 

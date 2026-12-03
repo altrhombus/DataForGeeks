@@ -25,8 +25,16 @@ from src.scrapers.ms.win_buildnumbers import (
 FIXTURES = Path(__file__).parent / "fixtures" / "ms"
 
 _EXPECTED_KEYS = {
-    "full_version", "build", "os_type", "major_version", "windows_version",
-    "release_date", "kb_article", "release_type", "is_expired", "article_url",
+    "full_version",
+    "build",
+    "os_type",
+    "major_version",
+    "windows_version",
+    "release_date",
+    "kb_article",
+    "release_type",
+    "is_expired",
+    "article_url",
 }
 
 
@@ -66,7 +74,15 @@ def hotpatch_html() -> str:
 
 
 @pytest.fixture(scope="module")
-def all_pages(win10_html, win11_html, server2016_html, server2019_html, server2022_html, server2025_html, hotpatch_html) -> dict[str, str]:
+def all_pages(
+    win10_html,
+    win11_html,
+    server2016_html,
+    server2019_html,
+    server2022_html,
+    server2025_html,
+    hotpatch_html,
+) -> dict[str, str]:
     return {
         _WIN10_URL: win10_html,
         _WIN11_URL: win11_html,
@@ -141,27 +157,39 @@ class TestParseStandardPage:
             assert r.major_version == 11
 
     def test_server2016_page_parses(self, server2016_html):
-        records = _parse_standard_page(server2016_html, os_type="server", fixed_major=None, category_filter="1607")
+        records = _parse_standard_page(
+            server2016_html, os_type="server", fixed_major=None, category_filter="1607"
+        )
         assert len(records) > 20
 
     def test_server2016_major_version(self, server2016_html):
-        for r in _parse_standard_page(server2016_html, os_type="server", fixed_major=None, category_filter="1607"):
+        for r in _parse_standard_page(
+            server2016_html, os_type="server", fixed_major=None, category_filter="1607"
+        ):
             assert r.major_version == 2016
 
     def test_server2016_windows_version(self, server2016_html):
-        for r in _parse_standard_page(server2016_html, os_type="server", fixed_major=None, category_filter="1607"):
+        for r in _parse_standard_page(
+            server2016_html, os_type="server", fixed_major=None, category_filter="1607"
+        ):
             assert r.windows_version == "1607"
 
     def test_server2019_page_parses(self, server2019_html):
-        records = _parse_standard_page(server2019_html, os_type="server", fixed_major=None, category_filter="1809")
+        records = _parse_standard_page(
+            server2019_html, os_type="server", fixed_major=None, category_filter="1809"
+        )
         assert len(records) > 20
 
     def test_server2019_major_version(self, server2019_html):
-        for r in _parse_standard_page(server2019_html, os_type="server", fixed_major=None, category_filter="1809"):
+        for r in _parse_standard_page(
+            server2019_html, os_type="server", fixed_major=None, category_filter="1809"
+        ):
             assert r.major_version == 2019
 
     def test_server2019_windows_version(self, server2019_html):
-        for r in _parse_standard_page(server2019_html, os_type="server", fixed_major=None, category_filter="1809"):
+        for r in _parse_standard_page(
+            server2019_html, os_type="server", fixed_major=None, category_filter="1809"
+        ):
             assert r.windows_version == "1809"
 
     def test_server2022_page_parses(self, server2022_html):
@@ -169,15 +197,21 @@ class TestParseStandardPage:
         assert len(records) > 20
 
     def test_server2025_page_parses(self, server2025_html):
-        records = _parse_standard_page(server2025_html, os_type="server", fixed_major=None, category_filter="2025")
+        records = _parse_standard_page(
+            server2025_html, os_type="server", fixed_major=None, category_filter="2025"
+        )
         assert len(records) > 20
 
     def test_server2025_major_version(self, server2025_html):
-        for r in _parse_standard_page(server2025_html, os_type="server", fixed_major=None, category_filter="2025"):
+        for r in _parse_standard_page(
+            server2025_html, os_type="server", fixed_major=None, category_filter="2025"
+        ):
             assert r.major_version == 2025
 
     def test_server2025_windows_version(self, server2025_html):
-        for r in _parse_standard_page(server2025_html, os_type="server", fixed_major=None, category_filter="2025"):
+        for r in _parse_standard_page(
+            server2025_html, os_type="server", fixed_major=None, category_filter="2025"
+        ):
             assert r.windows_version == "2025"
 
     def test_server_os_type(self, server2022_html):
@@ -245,7 +279,9 @@ class TestWinBuildNumbersScraper:
     def test_no_duplicates(self, all_pages):
         records = WinBuildNumbersScraper().parse(all_pages)
         # os_type is part of the dedup key: shared builds (e.g. 14393.x) coexist as client + server
-        keys = [(r["full_version"], r["release_date"], r["kb_article"], r["os_type"]) for r in records]
+        keys = [
+            (r["full_version"], r["release_date"], r["kb_article"], r["os_type"]) for r in records
+        ]
         assert len(keys) == len(set(keys))
 
     def test_sorted_by_date_then_build(self, all_pages):
@@ -294,7 +330,9 @@ class TestWinBuildNumbersScraper:
 
 class TestLoadManualRecords:
     def test_missing_file_returns_empty(self, tmp_path, monkeypatch):
-        monkeypatch.setattr(win_buildnumbers, "_MANUAL_RECORDS_PATH", tmp_path / "does-not-exist.json")
+        monkeypatch.setattr(
+            win_buildnumbers, "_MANUAL_RECORDS_PATH", tmp_path / "does-not-exist.json"
+        )
         assert _load_manual_records() == []
 
     def test_loads_entries_and_derives_article_url(self, tmp_path, monkeypatch):
@@ -347,7 +385,10 @@ class TestLoadManualRecords:
         monkeypatch.setattr(win_buildnumbers, "_MANUAL_RECORDS_PATH", manual_file)
 
         records = WinBuildNumbersScraper().parse(all_pages)
-        assert any(r["full_version"] == "10.0.26300.9457" and r["kb_article"] == "KB5129195" for r in records)
+        assert any(
+            r["full_version"] == "10.0.26300.9457" and r["kb_article"] == "KB5129195"
+            for r in records
+        )
 
 
 # ── ValueError guard test ─────────────────────────────────────────────────────
