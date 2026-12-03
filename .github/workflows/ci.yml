@@ -22,6 +22,9 @@ jobs:
       - name: Lint (Ruff)
         run: uv run ruff check .
 
+      - name: Format check (Ruff)
+        run: uv run ruff format --check .
+
       - name: Type check (Pyright)
         run: uv run pyright
 
