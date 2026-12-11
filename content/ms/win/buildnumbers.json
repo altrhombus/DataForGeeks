@@ -3,7 +3,7 @@
     "provider": "DataForGeeks",
     "apiVersion": "v2",
     "dataset": "windows-update-history",
-    "recordCount": 1989,
+    "recordCount": 2005,
     "sourceUrls": [
       "https://support.microsoft.com/en-us/topic/windows-10-update-history-24ea91f4-36e7-d8fd-0ddb-d79d9d0cdbda",
       "https://aka.ms/Windows11UpdateHistory",
@@ -13,8 +13,8 @@
       "https://support.microsoft.com/en-us/topic/windows-server-2025-update-history-10f58da7-e57b-4a9d-9c16-9f1dcd72d7d7",
       "https://support.microsoft.com/en-us/topic/release-notes-for-hotpatch-on-windows-11-enterprise-version-25h2-0bbaa1c7-5070-41ca-a7c9-4ead79602dbf"
     ],
-    "lastModified": "2026-12-09T03:04:08Z",
-    "lastCollected": "2026-12-09T03:04:08Z"
+    "lastModified": "2026-12-11T08:45:46Z",
+    "lastCollected": "2026-12-11T08:45:46Z"
   },
   "data": [
     {
@@ -23790,8 +23790,8 @@
       "article_url": "https://support.microsoft.com/help/5133464"
     },
     {
-      "full_version": "10.0.26100.10222",
-      "build": "26100.10222",
+      "full_version": "10.0.26100.10185",
+      "build": "26100.10185",
       "os_type": "client",
       "major_version": 11,
       "windows_version": "24H2",
@@ -23826,8 +23826,8 @@
       "article_url": "https://support.microsoft.com/help/5134635"
     },
     {
-      "full_version": "10.0.26200.10222",
-      "build": "26200.10222",
+      "full_version": "10.0.26200.10185",
+      "build": "26200.10185",
       "os_type": "client",
       "major_version": 11,
       "windows_version": "25H2",
@@ -23848,6 +23848,18 @@
       "release_type": "Standard",
       "is_expired": false,
       "article_url": "https://support.microsoft.com/help/5135566"
+    },
+    {
+      "full_version": "10.0.26300.10185",
+      "build": "26300.10185",
+      "os_type": "client",
+      "major_version": 11,
+      "windows_version": "26H2",
+      "release_date": "2026-12-08",
+      "kb_article": "KB5135659",
+      "release_type": "Hotpatch",
+      "is_expired": false,
+      "article_url": "https://support.microsoft.com/help/5135659"
     },
     {
       "full_version": "10.0.26300.10222",
@@ -23884,6 +23896,186 @@
       "release_type": "Standard",
       "is_expired": false,
       "article_url": "https://support.microsoft.com/help/5135564"
+    },
+    {
+      "full_version": "10.0.14393.9784",
+      "build": "14393.9784",
+      "os_type": "client",
+      "major_version": 10,
+      "windows_version": "1607",
+      "release_date": "2026-12-10",
+      "kb_article": "KB5143581",
+      "release_type": "Out-of-band",
+      "is_expired": false,
+      "article_url": "https://support.microsoft.com/help/5143581"
+    },
+    {
+      "full_version": "10.0.14393.9784",
+      "build": "14393.9784",
+      "os_type": "server",
+      "major_version": 2016,
+      "windows_version": "1607",
+      "release_date": "2026-12-10",
+      "kb_article": "KB5143581",
+      "release_type": "Out-of-band",
+      "is_expired": false,
+      "article_url": "https://support.microsoft.com/help/5143581"
+    },
+    {
+      "full_version": "10.0.17763.9625",
+      "build": "17763.9625",
+      "os_type": "client",
+      "major_version": 10,
+      "windows_version": "1809",
+      "release_date": "2026-12-10",
+      "kb_article": "KB5143582",
+      "release_type": "Out-of-band",
+      "is_expired": false,
+      "article_url": "https://support.microsoft.com/help/5143582"
+    },
+    {
+      "full_version": "10.0.17763.9625",
+      "build": "17763.9625",
+      "os_type": "server",
+      "major_version": 2019,
+      "windows_version": "1809",
+      "release_date": "2026-12-10",
+      "kb_article": "KB5143582",
+      "release_type": "Out-of-band",
+      "is_expired": false,
+      "article_url": "https://support.microsoft.com/help/5143582"
+    },
+    {
+      "full_version": "10.0.19044.7943",
+      "build": "19044.7943",
+      "os_type": "client",
+      "major_version": 10,
+      "windows_version": "21H2",
+      "release_date": "2026-12-10",
+      "kb_article": "KB5143583",
+      "release_type": "Out-of-band",
+      "is_expired": false,
+      "article_url": "https://support.microsoft.com/help/5143583"
+    },
+    {
+      "full_version": "10.0.19045.7943",
+      "build": "19045.7943",
+      "os_type": "client",
+      "major_version": 10,
+      "windows_version": "22H2",
+      "release_date": "2026-12-10",
+      "kb_article": "KB5143583",
+      "release_type": "Out-of-band",
+      "is_expired": false,
+      "article_url": "https://support.microsoft.com/help/5143583"
+    },
+    {
+      "full_version": "10.0.20348.6019",
+      "build": "20348.6019",
+      "os_type": "server",
+      "major_version": 2022,
+      "windows_version": "2022",
+      "release_date": "2026-12-10",
+      "kb_article": "KB5143584",
+      "release_type": "Out-of-band",
+      "is_expired": false,
+      "article_url": "https://support.microsoft.com/help/5143584"
+    },
+    {
+      "full_version": "10.0.26100.10187",
+      "build": "26100.10187",
+      "os_type": "client",
+      "major_version": 11,
+      "windows_version": "24H2",
+      "release_date": "2026-12-10",
+      "kb_article": "KB5143587",
+      "release_type": "Hotpatch-OOB",
+      "is_expired": false,
+      "article_url": "https://support.microsoft.com/help/5143587"
+    },
+    {
+      "full_version": "10.0.26100.10251",
+      "build": "26100.10251",
+      "os_type": "client",
+      "major_version": 11,
+      "windows_version": "24H2",
+      "release_date": "2026-12-10",
+      "kb_article": "KB5143579",
+      "release_type": "Out-of-band",
+      "is_expired": false,
+      "article_url": "https://support.microsoft.com/help/5143579"
+    },
+    {
+      "full_version": "10.0.26100.34034",
+      "build": "26100.34034",
+      "os_type": "server",
+      "major_version": 2025,
+      "windows_version": "2025",
+      "release_date": "2026-12-10",
+      "kb_article": "KB5143580",
+      "release_type": "Out-of-band",
+      "is_expired": false,
+      "article_url": "https://support.microsoft.com/help/5143580"
+    },
+    {
+      "full_version": "10.0.26200.10187",
+      "build": "26200.10187",
+      "os_type": "client",
+      "major_version": 11,
+      "windows_version": "25H2",
+      "release_date": "2026-12-10",
+      "kb_article": "KB5143587",
+      "release_type": "Hotpatch-OOB",
+      "is_expired": false,
+      "article_url": "https://support.microsoft.com/help/5143587"
+    },
+    {
+      "full_version": "10.0.26200.10251",
+      "build": "26200.10251",
+      "os_type": "client",
+      "major_version": 11,
+      "windows_version": "25H2",
+      "release_date": "2026-12-10",
+      "kb_article": "KB5143579",
+      "release_type": "Out-of-band",
+      "is_expired": false,
+      "article_url": "https://support.microsoft.com/help/5143579"
+    },
+    {
+      "full_version": "10.0.26300.10187",
+      "build": "26300.10187",
+      "os_type": "client",
+      "major_version": 11,
+      "windows_version": "26H2",
+      "release_date": "2026-12-10",
+      "kb_article": "KB5143587",
+      "release_type": "Hotpatch-OOB",
+      "is_expired": false,
+      "article_url": "https://support.microsoft.com/help/5143587"
+    },
+    {
+      "full_version": "10.0.26300.10251",
+      "build": "26300.10251",
+      "os_type": "client",
+      "major_version": 11,
+      "windows_version": "26H2",
+      "release_date": "2026-12-10",
+      "kb_article": "KB5143579",
+      "release_type": "Out-of-band",
+      "is_expired": false,
+      "article_url": "https://support.microsoft.com/help/5143579"
+    },
+    {
+      "full_version": "10.0.28000.3782",
+      "build": "28000.3782",
+      "os_type": "client",
+      "major_version": 11,
+      "windows_version": "26H1",
+      "release_date": "2026-12-10",
+      "kb_article": "KB5143578",
+      "release_type": "Out-of-band",
+      "is_expired": false,
+      "article_url": "https://support.microsoft.com/help/5143578"
     }
   ]
 }
