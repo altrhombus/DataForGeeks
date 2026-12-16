@@ -3,13 +3,13 @@
     "provider": "DataForGeeks",
     "apiVersion": "v2",
     "dataset": "ios-releases",
-    "recordCount": 272,
+    "recordCount": 276,
     "sourceUrls": [
       "https://support.apple.com/en-us/100100",
       "https://support.apple.com/en-us/121012"
     ],
-    "lastModified": "2026-11-10T14:35:41Z",
-    "lastCollected": "2026-11-10T14:35:41Z"
+    "lastModified": "2026-12-16T02:03:56Z",
+    "lastCollected": "2026-12-16T02:03:56Z"
   },
   "data": [
     {
@@ -1643,6 +1643,30 @@
       "version": "27.2.1",
       "major_version": 27,
       "release_date": "2026-11-09"
+    },
+    {
+      "product": "iOS",
+      "version": "26.7.4",
+      "major_version": 26,
+      "release_date": "2026-12-14"
+    },
+    {
+      "product": "iOS",
+      "version": "27.3",
+      "major_version": 27,
+      "release_date": "2026-12-14"
+    },
+    {
+      "product": "iPadOS",
+      "version": "26.7.4",
+      "major_version": 26,
+      "release_date": "2026-12-14"
+    },
+    {
+      "product": "iPadOS",
+      "version": "27.3",
+      "major_version": 27,
+      "release_date": "2026-12-14"
     }
   ]
 }
