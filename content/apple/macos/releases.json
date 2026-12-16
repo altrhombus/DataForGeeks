@@ -3,13 +3,13 @@
     "provider": "DataForGeeks",
     "apiVersion": "v2",
     "dataset": "macos-releases",
-    "recordCount": 131,
+    "recordCount": 133,
     "sourceUrls": [
       "https://support.apple.com/en-us/100100",
       "https://support.apple.com/en-us/121012"
     ],
-    "lastModified": "2026-11-10T14:25:56Z",
-    "lastCollected": "2026-11-10T14:25:56Z"
+    "lastModified": "2026-12-16T01:57:27Z",
+    "lastCollected": "2026-12-16T01:57:27Z"
   },
   "data": [
     {
@@ -797,6 +797,18 @@
       "version": "26.7.3",
       "major_version": 26,
       "release_date": "2026-11-09"
+    },
+    {
+      "os_name": "Sequoia",
+      "version": "15.8.4",
+      "major_version": 15,
+      "release_date": "2026-12-14"
+    },
+    {
+      "os_name": "Tahoe",
+      "version": "26.7.4",
+      "major_version": 26,
+      "release_date": "2026-12-14"
     }
   ]
 }
