@@ -3,13 +3,13 @@
     "provider": "DataForGeeks",
     "apiVersion": "v2",
     "dataset": "edge-releases",
-    "recordCount": 386,
+    "recordCount": 390,
     "sourceUrls": [
       "https://learn.microsoft.com/en-us/deployedge/microsoft-edge-relnote-stable-channel",
       "https://learn.microsoft.com/en-us/deployedge/microsoft-edge-relnote-archive-stable-channel"
     ],
-    "lastModified": "2026-12-15T00:43:10Z",
-    "lastCollected": "2026-12-15T00:43:10Z"
+    "lastModified": "2026-12-21T14:24:02Z",
+    "lastCollected": "2026-12-21T14:24:02Z"
   },
   "data": [
     {
@@ -1941,6 +1941,26 @@
       "version": "159.0.4402.55",
       "major_version": 159,
       "release_date": "2026-12-10"
+    },
+    {
+      "version": "156.0.4314.153",
+      "major_version": 156,
+      "release_date": "2026-12-17"
+    },
+    {
+      "version": "159.0.4402.70",
+      "major_version": 159,
+      "release_date": "2026-12-17"
+    },
+    {
+      "version": "156.0.4314.155",
+      "major_version": 156,
+      "release_date": "2026-12-18"
+    },
+    {
+      "version": "159.0.4402.72",
+      "major_version": 159,
+      "release_date": "2026-12-18"
     }
   ]
 }
