@@ -1,11 +1,32 @@
 {
   "DataForGeeks": {
-    "LastUpdatedUTC": "2026-12-16T08:21:02.2630845Z",
+    "LastUpdatedUTC": "2026-12-21T23:59:48.764812Z",
     "SourceList": [
       "https://learn.microsoft.com/en-us/officeupdates/update-history-microsoft365-apps-by-date"
     ]
   },
   "Data": [
+    {
+      "ReleaseDate": "2026-12-21",
+      "Channel": "Current",
+      "Build": "20625.20262",
+      "Version": "2611",
+      "FullBuild": "16.0.20625.20262"
+    },
+    {
+      "ReleaseDate": "2026-12-19",
+      "Channel": "Monthly Enterprise",
+      "Build": "20625.20254",
+      "Version": "2611",
+      "FullBuild": "16.0.20625.20254"
+    },
+    {
+      "ReleaseDate": "2026-12-19",
+      "Channel": "Current",
+      "Build": "20625.20254",
+      "Version": "2611",
+      "FullBuild": "16.0.20625.20254"
+    },
     {
       "ReleaseDate": "2026-12-15",
       "Channel": "Monthly Enterprise",
@@ -29,31 +50,17 @@
     },
     {
       "ReleaseDate": "2026-12-08",
-      "Channel": "Semi-Annual Enterprise",
-      "Build": "20625.20202",
+      "Channel": "Current",
+      "Build": "20625.20206",
       "Version": "2611",
-      "FullBuild": "16.0.20625.20202"
-    },
-    {
-      "ReleaseDate": "2026-12-08",
-      "Channel": "Semi-Annual Enterprise",
-      "Build": "20527.20276",
-      "Version": "2610",
-      "FullBuild": "16.0.20527.20276"
-    },
-    {
-      "ReleaseDate": "2026-12-08",
-      "Channel": "Semi-Annual Enterprise",
-      "Build": "20430.20332",
-      "Version": "2609",
-      "FullBuild": "16.0.20430.20332"
+      "FullBuild": "16.0.20625.20206"
     },
     {
       "ReleaseDate": "2026-12-08",
       "Channel": "Monthly Enterprise",
-      "Build": "20625.20204",
-      "Version": "2611",
-      "FullBuild": "16.0.20625.20204"
+      "Build": "20430.20334",
+      "Version": "2609",
+      "FullBuild": "16.0.20430.20334"
     },
     {
       "ReleaseDate": "2026-12-08",
@@ -65,16 +72,30 @@
     {
       "ReleaseDate": "2026-12-08",
       "Channel": "Monthly Enterprise",
-      "Build": "20430.20334",
-      "Version": "2609",
-      "FullBuild": "16.0.20430.20334"
+      "Build": "20625.20204",
+      "Version": "2611",
+      "FullBuild": "16.0.20625.20204"
     },
     {
       "ReleaseDate": "2026-12-08",
-      "Channel": "Current",
-      "Build": "20625.20206",
+      "Channel": "Semi-Annual Enterprise",
+      "Build": "20430.20332",
+      "Version": "2609",
+      "FullBuild": "16.0.20430.20332"
+    },
+    {
+      "ReleaseDate": "2026-12-08",
+      "Channel": "Semi-Annual Enterprise",
+      "Build": "20527.20276",
+      "Version": "2610",
+      "FullBuild": "16.0.20527.20276"
+    },
+    {
+      "ReleaseDate": "2026-12-08",
+      "Channel": "Semi-Annual Enterprise",
+      "Build": "20625.20202",
       "Version": "2611",
-      "FullBuild": "16.0.20625.20206"
+      "FullBuild": "16.0.20625.20202"
     },
     {
       "ReleaseDate": "2026-12-01",
@@ -99,31 +120,10 @@
     },
     {
       "ReleaseDate": "2026-11-10",
-      "Channel": "Semi-Annual Enterprise",
-      "Build": "20527.20192",
+      "Channel": "Current",
+      "Build": "20527.20196",
       "Version": "2610",
-      "FullBuild": "16.0.20527.20192"
-    },
-    {
-      "ReleaseDate": "2026-11-10",
-      "Channel": "Semi-Annual Enterprise",
-      "Build": "20430.20262",
-      "Version": "2609",
-      "FullBuild": "16.0.20430.20262"
-    },
-    {
-      "ReleaseDate": "2026-11-10",
-      "Channel": "Semi-Annual Enterprise",
-      "Build": "20326.20318",
-      "Version": "2608",
-      "FullBuild": "16.0.20326.20318"
-    },
-    {
-      "ReleaseDate": "2026-11-10",
-      "Channel": "Monthly Enterprise",
-      "Build": "20527.20194",
-      "Version": "2610",
-      "FullBuild": "16.0.20527.20194"
+      "FullBuild": "16.0.20527.20196"
     },
     {
       "ReleaseDate": "2026-11-10",
@@ -135,16 +135,37 @@
     {
       "ReleaseDate": "2026-11-10",
       "Channel": "Monthly Enterprise",
+      "Build": "20527.20194",
+      "Version": "2610",
+      "FullBuild": "16.0.20527.20194"
+    },
+    {
+      "ReleaseDate": "2026-11-10",
+      "Channel": "Monthly Enterprise",
       "Build": "20326.20320",
       "Version": "2608",
       "FullBuild": "16.0.20326.20320"
     },
     {
       "ReleaseDate": "2026-11-10",
-      "Channel": "Current",
-      "Build": "20527.20196",
+      "Channel": "Semi-Annual Enterprise",
+      "Build": "20430.20262",
+      "Version": "2609",
+      "FullBuild": "16.0.20430.20262"
+    },
+    {
+      "ReleaseDate": "2026-11-10",
+      "Channel": "Semi-Annual Enterprise",
+      "Build": "20527.20192",
       "Version": "2610",
-      "FullBuild": "16.0.20527.20196"
+      "FullBuild": "16.0.20527.20192"
+    },
+    {
+      "ReleaseDate": "2026-11-10",
+      "Channel": "Semi-Annual Enterprise",
+      "Build": "20326.20318",
+      "Version": "2608",
+      "FullBuild": "16.0.20326.20318"
     },
     {
       "ReleaseDate": "2026-11-04",
@@ -169,31 +190,10 @@
     },
     {
       "ReleaseDate": "2026-10-13",
-      "Channel": "Semi-Annual Enterprise",
-      "Build": "20430.20178",
+      "Channel": "Current",
+      "Build": "20430.20182",
       "Version": "2609",
-      "FullBuild": "16.0.20430.20178"
-    },
-    {
-      "ReleaseDate": "2026-10-13",
-      "Channel": "Semi-Annual Enterprise",
-      "Build": "20326.20230",
-      "Version": "2608",
-      "FullBuild": "16.0.20326.20230"
-    },
-    {
-      "ReleaseDate": "2026-10-13",
-      "Channel": "Semi-Annual Enterprise",
-      "Build": "20228.20274",
-      "Version": "2607",
-      "FullBuild": "16.0.20228.20274"
-    },
-    {
-      "ReleaseDate": "2026-10-13",
-      "Channel": "Monthly Enterprise",
-      "Build": "20430.20180",
-      "Version": "2609",
-      "FullBuild": "16.0.20430.20180"
+      "FullBuild": "16.0.20430.20182"
     },
     {
       "ReleaseDate": "2026-10-13",
@@ -205,16 +205,37 @@
     {
       "ReleaseDate": "2026-10-13",
       "Channel": "Monthly Enterprise",
+      "Build": "20430.20180",
+      "Version": "2609",
+      "FullBuild": "16.0.20430.20180"
+    },
+    {
+      "ReleaseDate": "2026-10-13",
+      "Channel": "Monthly Enterprise",
       "Build": "20228.20276",
       "Version": "2607",
       "FullBuild": "16.0.20228.20276"
     },
     {
       "ReleaseDate": "2026-10-13",
-      "Channel": "Current",
-      "Build": "20430.20182",
+      "Channel": "Semi-Annual Enterprise",
+      "Build": "20326.20230",
+      "Version": "2608",
+      "FullBuild": "16.0.20326.20230"
+    },
+    {
+      "ReleaseDate": "2026-10-13",
+      "Channel": "Semi-Annual Enterprise",
+      "Build": "20430.20178",
       "Version": "2609",
-      "FullBuild": "16.0.20430.20182"
+      "FullBuild": "16.0.20430.20178"
+    },
+    {
+      "ReleaseDate": "2026-10-13",
+      "Channel": "Semi-Annual Enterprise",
+      "Build": "20228.20274",
+      "Version": "2607",
+      "FullBuild": "16.0.20228.20274"
     },
     {
       "ReleaseDate": "2026-10-06",
@@ -243,6 +264,13 @@
       "Build": "20326.20158",
       "Version": "2608",
       "FullBuild": "16.0.20326.20158"
+    },
+    {
+      "ReleaseDate": "2026-09-08",
+      "Channel": "Monthly Enterprise",
+      "Build": "20131.20260",
+      "Version": "2606",
+      "FullBuild": "16.0.20131.20260"
     },
     {
       "ReleaseDate": "2026-09-08",
@@ -278,13 +306,6 @@
       "Build": "20228.20226",
       "Version": "2607",
       "FullBuild": "16.0.20228.20226"
-    },
-    {
-      "ReleaseDate": "2026-09-08",
-      "Channel": "Monthly Enterprise",
-      "Build": "20131.20260",
-      "Version": "2606",
-      "FullBuild": "16.0.20131.20260"
     },
     {
       "ReleaseDate": "2026-09-08",
@@ -386,27 +407,6 @@
     },
     {
       "ReleaseDate": "2026-07-14",
-      "Channel": "Current",
-      "Build": "20131.20154",
-      "Version": "2606",
-      "FullBuild": "16.0.20131.20154"
-    },
-    {
-      "ReleaseDate": "2026-07-14",
-      "Channel": "Monthly Enterprise",
-      "Build": "19929.20264",
-      "Version": "2604",
-      "FullBuild": "16.0.19929.20264"
-    },
-    {
-      "ReleaseDate": "2026-07-14",
-      "Channel": "Monthly Enterprise",
-      "Build": "20026.20236",
-      "Version": "2605",
-      "FullBuild": "16.0.20026.20236"
-    },
-    {
-      "ReleaseDate": "2026-07-14",
       "Channel": "Semi-Annual Enterprise",
       "Build": "20131.20150",
       "Version": "2606",
@@ -425,6 +425,27 @@
       "Build": "20131.20152",
       "Version": "2606",
       "FullBuild": "16.0.20131.20152"
+    },
+    {
+      "ReleaseDate": "2026-07-14",
+      "Channel": "Monthly Enterprise",
+      "Build": "20026.20236",
+      "Version": "2605",
+      "FullBuild": "16.0.20026.20236"
+    },
+    {
+      "ReleaseDate": "2026-07-14",
+      "Channel": "Monthly Enterprise",
+      "Build": "19929.20264",
+      "Version": "2604",
+      "FullBuild": "16.0.19929.20264"
+    },
+    {
+      "ReleaseDate": "2026-07-14",
+      "Channel": "Current",
+      "Build": "20131.20154",
+      "Version": "2606",
+      "FullBuild": "16.0.20131.20154"
     },
     {
       "ReleaseDate": "2026-07-07",
@@ -470,17 +491,17 @@
     },
     {
       "ReleaseDate": "2026-06-09",
-      "Channel": "Monthly Enterprise",
-      "Build": "20026.20166",
-      "Version": "2605",
-      "FullBuild": "16.0.20026.20166"
-    },
-    {
-      "ReleaseDate": "2026-06-09",
       "Channel": "Semi-Annual Enterprise",
       "Build": "19127.20678",
       "Version": "2508",
       "FullBuild": "16.0.19127.20678"
+    },
+    {
+      "ReleaseDate": "2026-06-09",
+      "Channel": "Monthly Enterprise",
+      "Build": "20026.20166",
+      "Version": "2605",
+      "FullBuild": "16.0.20026.20166"
     },
     {
       "ReleaseDate": "2026-06-09",
@@ -512,10 +533,10 @@
     },
     {
       "ReleaseDate": "2026-05-14",
-      "Channel": "Current",
-      "Build": "19929.20172",
-      "Version": "2604",
-      "FullBuild": "16.0.19929.20172"
+      "Channel": "Monthly Enterprise",
+      "Build": "19725.20346",
+      "Version": "2602",
+      "FullBuild": "16.0.19725.20346"
     },
     {
       "ReleaseDate": "2026-05-14",
@@ -526,10 +547,10 @@
     },
     {
       "ReleaseDate": "2026-05-14",
-      "Channel": "Monthly Enterprise",
-      "Build": "19725.20346",
-      "Version": "2602",
-      "FullBuild": "16.0.19725.20346"
+      "Channel": "Current",
+      "Build": "19929.20172",
+      "Version": "2604",
+      "FullBuild": "16.0.19929.20172"
     },
     {
       "ReleaseDate": "2026-05-14",
@@ -618,16 +639,16 @@
     {
       "ReleaseDate": "2026-04-14",
       "Channel": "Monthly Enterprise",
-      "Build": "19725.20244",
-      "Version": "2602",
-      "FullBuild": "16.0.19725.20244"
+      "Build": "19822.20180",
+      "Version": "2603",
+      "FullBuild": "16.0.19822.20180"
     },
     {
       "ReleaseDate": "2026-04-14",
       "Channel": "Monthly Enterprise",
-      "Build": "19822.20180",
-      "Version": "2603",
-      "FullBuild": "16.0.19822.20180"
+      "Build": "19725.20244",
+      "Version": "2602",
+      "FullBuild": "16.0.19725.20244"
     },
     {
       "ReleaseDate": "2026-04-14",
@@ -926,13 +947,6 @@
     {
       "ReleaseDate": "2025-11-11",
       "Channel": "Monthly Enterprise",
-      "Build": "19029.20300",
-      "Version": "2507",
-      "FullBuild": "16.0.19029.20300"
-    },
-    {
-      "ReleaseDate": "2025-11-11",
-      "Channel": "Monthly Enterprise",
       "Build": "19127.20358",
       "Version": "2508",
       "FullBuild": "16.0.19127.20358"
@@ -943,6 +957,13 @@
       "Build": "19231.20246",
       "Version": "2509",
       "FullBuild": "16.0.19231.20246"
+    },
+    {
+      "ReleaseDate": "2025-11-11",
+      "Channel": "Monthly Enterprise",
+      "Build": "19029.20300",
+      "Version": "2507",
+      "FullBuild": "16.0.19029.20300"
     },
     {
       "ReleaseDate": "2025-11-04",
@@ -974,6 +995,13 @@
     },
     {
       "ReleaseDate": "2025-10-14",
+      "Channel": "Current",
+      "Build": "19231.20194",
+      "Version": "2509",
+      "FullBuild": "16.0.19231.20194"
+    },
+    {
+      "ReleaseDate": "2025-10-14",
       "Channel": "Monthly Enterprise",
       "Build": "19127.20302",
       "Version": "2508",
@@ -992,13 +1020,6 @@
       "Build": "18925.20268",
       "Version": "2506",
       "FullBuild": "16.0.18925.20268"
-    },
-    {
-      "ReleaseDate": "2025-10-14",
-      "Channel": "Current",
-      "Build": "19231.20194",
-      "Version": "2509",
-      "FullBuild": "16.0.19231.20194"
     },
     {
       "ReleaseDate": "2025-10-07",
@@ -1093,17 +1114,17 @@
     },
     {
       "ReleaseDate": "2025-08-12",
-      "Channel": "Monthly Enterprise",
-      "Build": "18925.20216",
-      "Version": "2506",
-      "FullBuild": "16.0.18925.20216"
-    },
-    {
-      "ReleaseDate": "2025-08-12",
       "Channel": "Semi-Annual Enterprise",
       "Build": "18526.20546",
       "Version": "2502",
       "FullBuild": "16.0.18526.20546"
+    },
+    {
+      "ReleaseDate": "2025-08-12",
+      "Channel": "Monthly Enterprise",
+      "Build": "18925.20216",
+      "Version": "2506",
+      "FullBuild": "16.0.18925.20216"
     },
     {
       "ReleaseDate": "2025-08-12",
@@ -1142,17 +1163,17 @@
     },
     {
       "ReleaseDate": "2025-07-08",
-      "Channel": "Monthly Enterprise",
-      "Build": "18623.20316",
-      "Version": "2503",
-      "FullBuild": "16.0.18623.20316"
+      "Channel": "Semi-Annual Enterprise",
+      "Build": "18526.20472",
+      "Version": "2502",
+      "FullBuild": "16.0.18526.20472"
     },
     {
       "ReleaseDate": "2025-07-08",
-      "Channel": "Current",
-      "Build": "18925.20158",
-      "Version": "2506",
-      "FullBuild": "16.0.18925.20158"
+      "Channel": "Monthly Enterprise",
+      "Build": "18827.20202",
+      "Version": "2505",
+      "FullBuild": "16.0.18827.20202"
     },
     {
       "ReleaseDate": "2025-07-08",
@@ -1164,16 +1185,16 @@
     {
       "ReleaseDate": "2025-07-08",
       "Channel": "Monthly Enterprise",
-      "Build": "18827.20202",
-      "Version": "2505",
-      "FullBuild": "16.0.18827.20202"
+      "Build": "18623.20316",
+      "Version": "2503",
+      "FullBuild": "16.0.18623.20316"
     },
     {
       "ReleaseDate": "2025-07-08",
-      "Channel": "Semi-Annual Enterprise",
-      "Build": "18526.20472",
-      "Version": "2502",
-      "FullBuild": "16.0.18526.20472"
+      "Channel": "Current",
+      "Build": "18925.20158",
+      "Version": "2506",
+      "FullBuild": "16.0.18925.20158"
     },
     {
       "ReleaseDate": "2025-07-01",
@@ -1191,20 +1212,6 @@
     },
     {
       "ReleaseDate": "2025-06-24",
-      "Channel": "Semi-Annual Enterprise",
-      "Build": "18526.20438",
-      "Version": "2502",
-      "FullBuild": "16.0.18526.20438"
-    },
-    {
-      "ReleaseDate": "2025-06-24",
-      "Channel": "Monthly Enterprise",
-      "Build": "18730.20226",
-      "Version": "2504",
-      "FullBuild": "16.0.18730.20226"
-    },
-    {
-      "ReleaseDate": "2025-06-24",
       "Channel": "Monthly Enterprise",
       "Build": "18623.20302",
       "Version": "2503",
@@ -1216,6 +1223,20 @@
       "Build": "18526.20438",
       "Version": "2502",
       "FullBuild": "16.0.18526.20438"
+    },
+    {
+      "ReleaseDate": "2025-06-24",
+      "Channel": "Semi-Annual Enterprise",
+      "Build": "18526.20438",
+      "Version": "2502",
+      "FullBuild": "16.0.18526.20438"
+    },
+    {
+      "ReleaseDate": "2025-06-24",
+      "Channel": "Monthly Enterprise",
+      "Build": "18730.20226",
+      "Version": "2504",
+      "FullBuild": "16.0.18730.20226"
     },
     {
       "ReleaseDate": "2025-06-17",
@@ -1234,13 +1255,6 @@
     {
       "ReleaseDate": "2025-06-10",
       "Channel": "Monthly Enterprise",
-      "Build": "18623.20298",
-      "Version": "2503",
-      "FullBuild": "16.0.18623.20298"
-    },
-    {
-      "ReleaseDate": "2025-06-10",
-      "Channel": "Monthly Enterprise",
       "Build": "18526.20416",
       "Version": "2502",
       "FullBuild": "16.0.18526.20416"
@@ -1251,6 +1265,13 @@
       "Build": "18730.20220",
       "Version": "2504",
       "FullBuild": "16.0.18730.20220"
+    },
+    {
+      "ReleaseDate": "2025-06-10",
+      "Channel": "Monthly Enterprise",
+      "Build": "18623.20298",
+      "Version": "2503",
+      "FullBuild": "16.0.18623.20298"
     },
     {
       "ReleaseDate": "2025-06-10",
@@ -2493,17 +2514,17 @@
     },
     {
       "ReleaseDate": "2022-11-08",
-      "Channel": "Monthly Enterprise",
-      "Build": "15629.20258",
-      "Version": "2209",
-      "FullBuild": "16.0.15629.20258"
-    },
-    {
-      "ReleaseDate": "2022-11-08",
       "Channel": "Semi-Annual Enterprise",
       "Build": "15601.20286",
       "Version": "2208",
       "FullBuild": "16.0.15601.20286"
+    },
+    {
+      "ReleaseDate": "2022-11-08",
+      "Channel": "Monthly Enterprise",
+      "Build": "15629.20258",
+      "Version": "2209",
+      "FullBuild": "16.0.15629.20258"
     },
     {
       "ReleaseDate": "2022-10-27",
@@ -3893,17 +3914,17 @@
     },
     {
       "ReleaseDate": "2020-02-11",
-      "Channel": "Current",
-      "Build": "12430.20264",
-      "Version": "2001",
-      "FullBuild": "16.0.12430.20264"
-    },
-    {
-      "ReleaseDate": "2020-02-11",
       "Channel": "Semi-Annual Enterprise",
       "Build": "11929.20606",
       "Version": "1908",
       "FullBuild": "16.0.11929.20606"
+    },
+    {
+      "ReleaseDate": "2020-02-11",
+      "Channel": "Current",
+      "Build": "12430.20264",
+      "Version": "2001",
+      "FullBuild": "16.0.12430.20264"
     },
     {
       "ReleaseDate": "2020-01-30",
@@ -3963,17 +3984,17 @@
     },
     {
       "ReleaseDate": "2019-11-22",
-      "Channel": "Semi-Annual Enterprise",
-      "Build": "11929.20494",
-      "Version": "1908",
-      "FullBuild": "16.0.11929.20494"
-    },
-    {
-      "ReleaseDate": "2019-11-22",
       "Channel": "Current",
       "Build": "12130.20410",
       "Version": "1910",
       "FullBuild": "16.0.12130.20410"
+    },
+    {
+      "ReleaseDate": "2019-11-22",
+      "Channel": "Semi-Annual Enterprise",
+      "Build": "11929.20494",
+      "Version": "1908",
+      "FullBuild": "16.0.11929.20494"
     },
     {
       "ReleaseDate": "2019-11-18",
@@ -4047,14 +4068,14 @@
     },
     {
       "ReleaseDate": "2019-09-10",
-      "Channel": "Current",
+      "Channel": "Semi-Annual Enterprise",
       "Build": "11929.20300",
       "Version": "1908",
       "FullBuild": "16.0.11929.20300"
     },
     {
       "ReleaseDate": "2019-09-10",
-      "Channel": "Semi-Annual Enterprise",
+      "Channel": "Current",
       "Build": "11929.20300",
       "Version": "1908",
       "FullBuild": "16.0.11929.20300"
@@ -4124,17 +4145,17 @@
     },
     {
       "ReleaseDate": "2019-06-11",
-      "Channel": "Current",
-      "Build": "11629.20246",
-      "Version": "1905",
-      "FullBuild": "16.0.11629.20246"
-    },
-    {
-      "ReleaseDate": "2019-06-11",
       "Channel": "Semi-Annual Enterprise",
       "Build": "11328.20318",
       "Version": "1902",
       "FullBuild": "16.0.11328.20318"
+    },
+    {
+      "ReleaseDate": "2019-06-11",
+      "Channel": "Current",
+      "Build": "11629.20246",
+      "Version": "1905",
+      "FullBuild": "16.0.11629.20246"
     },
     {
       "ReleaseDate": "2019-06-03",
@@ -4208,17 +4229,17 @@
     },
     {
       "ReleaseDate": "2019-04-09",
-      "Channel": "Current",
-      "Build": "11425.20204",
-      "Version": "1903",
-      "FullBuild": "16.0.11425.20204"
-    },
-    {
-      "ReleaseDate": "2019-04-09",
       "Channel": "Semi-Annual Enterprise",
       "Build": "11328.20230",
       "Version": "1902",
       "FullBuild": "16.0.11328.20230"
+    },
+    {
+      "ReleaseDate": "2019-04-09",
+      "Channel": "Current",
+      "Build": "11425.20204",
+      "Version": "1903",
+      "FullBuild": "16.0.11425.20204"
     },
     {
       "ReleaseDate": "2019-04-01",
@@ -4285,17 +4306,17 @@
     },
     {
       "ReleaseDate": "2019-01-08",
-      "Channel": "Current",
-      "Build": "11126.20196",
-      "Version": "1812",
-      "FullBuild": "16.0.11126.20196"
-    },
-    {
-      "ReleaseDate": "2019-01-08",
       "Channel": "Semi-Annual Enterprise",
       "Build": "10730.20264",
       "Version": "1808",
       "FullBuild": "16.0.10730.20264"
+    },
+    {
+      "ReleaseDate": "2019-01-08",
+      "Channel": "Current",
+      "Build": "11126.20196",
+      "Version": "1812",
+      "FullBuild": "16.0.11126.20196"
     },
     {
       "ReleaseDate": "2019-01-03",
@@ -4355,17 +4376,17 @@
     },
     {
       "ReleaseDate": "2018-10-09",
-      "Channel": "Current",
-      "Build": "10827.20150",
-      "Version": "1809",
-      "FullBuild": "16.0.10827.20150"
-    },
-    {
-      "ReleaseDate": "2018-10-09",
       "Channel": "Semi-Annual Enterprise",
       "Build": "10730.20155",
       "Version": "1808",
       "FullBuild": "16.0.10730.20155"
+    },
+    {
+      "ReleaseDate": "2018-10-09",
+      "Channel": "Current",
+      "Build": "10827.20150",
+      "Version": "1809",
+      "FullBuild": "16.0.10827.20150"
     },
     {
       "ReleaseDate": "2018-09-27",
@@ -4425,17 +4446,17 @@
     },
     {
       "ReleaseDate": "2018-07-10",
-      "Channel": "Current",
-      "Build": "10228.20104",
-      "Version": "1806",
-      "FullBuild": "16.0.10228.20104"
-    },
-    {
-      "ReleaseDate": "2018-07-10",
       "Channel": "Semi-Annual Enterprise",
       "Build": "9126.2259",
       "Version": "1803",
       "FullBuild": "16.0.9126.2259"
+    },
+    {
+      "ReleaseDate": "2018-07-10",
+      "Channel": "Current",
+      "Build": "10228.20104",
+      "Version": "1806",
+      "FullBuild": "16.0.10228.20104"
     },
     {
       "ReleaseDate": "2018-06-25",
@@ -4495,17 +4516,17 @@
     },
     {
       "ReleaseDate": "2018-05-08",
-      "Channel": "Semi-Annual Enterprise",
-      "Build": "9126.2191",
-      "Version": "1803",
-      "FullBuild": "16.0.9126.2191"
-    },
-    {
-      "ReleaseDate": "2018-05-08",
       "Channel": "Current",
       "Build": "9226.2126",
       "Version": "1804",
       "FullBuild": "16.0.9226.2126"
+    },
+    {
+      "ReleaseDate": "2018-05-08",
+      "Channel": "Semi-Annual Enterprise",
+      "Build": "9126.2191",
+      "Version": "1803",
+      "FullBuild": "16.0.9126.2191"
     },
     {
       "ReleaseDate": "2018-04-25",
@@ -4565,17 +4586,17 @@
     },
     {
       "ReleaseDate": "2018-02-13",
-      "Channel": "Semi-Annual Enterprise",
-      "Build": "8431.2215",
-      "Version": "1708",
-      "FullBuild": "16.0.8431.2215"
-    },
-    {
-      "ReleaseDate": "2018-02-13",
       "Channel": "Current",
       "Build": "9001.2171",
       "Version": "1801",
       "FullBuild": "16.0.9001.2171"
+    },
+    {
+      "ReleaseDate": "2018-02-13",
+      "Channel": "Semi-Annual Enterprise",
+      "Build": "8431.2215",
+      "Version": "1708",
+      "FullBuild": "16.0.8431.2215"
     },
     {
       "ReleaseDate": "2018-02-07",
@@ -4663,17 +4684,17 @@
     },
     {
       "ReleaseDate": "2017-11-14",
-      "Channel": "Current",
-      "Build": "8625.2127",
-      "Version": "1710",
-      "FullBuild": "16.0.8625.2127"
-    },
-    {
-      "ReleaseDate": "2017-11-14",
       "Channel": "Semi-Annual Enterprise",
       "Build": "8431.2110",
       "Version": "1708",
       "FullBuild": "16.0.8431.2110"
+    },
+    {
+      "ReleaseDate": "2017-11-14",
+      "Channel": "Current",
+      "Build": "8625.2127",
+      "Version": "1710",
+      "FullBuild": "16.0.8625.2127"
     },
     {
       "ReleaseDate": "2017-11-02",
@@ -4726,17 +4747,17 @@
     },
     {
       "ReleaseDate": "2017-09-12",
-      "Channel": "Semi-Annual Enterprise",
-      "Build": "8431.2079",
-      "Version": "1708",
-      "FullBuild": "16.0.8431.2079"
-    },
-    {
-      "ReleaseDate": "2017-09-12",
       "Channel": "Current",
       "Build": "8326.2107",
       "Version": "1707",
       "FullBuild": "16.0.8326.2107"
+    },
+    {
+      "ReleaseDate": "2017-09-12",
+      "Channel": "Semi-Annual Enterprise",
+      "Build": "8431.2079",
+      "Version": "1708",
+      "FullBuild": "16.0.8431.2079"
     },
     {
       "ReleaseDate": "2017-08-29",
@@ -4817,17 +4838,17 @@
     },
     {
       "ReleaseDate": "2017-07-13",
-      "Channel": "Current",
-      "Build": "8229.2086",
-      "Version": "1706",
-      "FullBuild": "16.0.8229.2086"
-    },
-    {
-      "ReleaseDate": "2017-07-13",
       "Channel": "Semi-Annual Enterprise",
       "Build": "8201.2136",
       "Version": "1705",
       "FullBuild": "16.0.8201.2136"
+    },
+    {
+      "ReleaseDate": "2017-07-13",
+      "Channel": "Current",
+      "Build": "8229.2086",
+      "Version": "1706",
+      "FullBuild": "16.0.8229.2086"
     },
     {
       "ReleaseDate": "2017-06-28",
@@ -4894,17 +4915,17 @@
     },
     {
       "ReleaseDate": "2017-04-11",
-      "Channel": "Current",
-      "Build": "7870.2038",
-      "Version": "1702",
-      "FullBuild": "16.0.7870.2038"
-    },
-    {
-      "ReleaseDate": "2017-04-11",
       "Channel": "Semi-Annual Enterprise",
       "Build": "7766.2076",
       "Version": "1701",
       "FullBuild": "16.0.7766.2076"
+    },
+    {
+      "ReleaseDate": "2017-04-11",
+      "Channel": "Current",
+      "Build": "7870.2038",
+      "Version": "1702",
+      "FullBuild": "16.0.7870.2038"
     },
     {
       "ReleaseDate": "2017-03-27",
