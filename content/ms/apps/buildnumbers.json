@@ -7,51 +7,58 @@
     "sourceUrls": [
       "https://learn.microsoft.com/en-us/officeupdates/update-history-microsoft365-apps-by-date"
     ],
-    "lastModified": "2026-12-21T23:50:41Z",
-    "lastCollected": "2026-12-21T23:50:41Z"
+    "lastModified": "2026-12-23T22:19:02Z",
+    "lastCollected": "2026-12-23T22:19:02Z"
   },
   "data": [
     {
-      "release_date": "2026-12-21",
-      "channel": "Current",
-      "build": "20625.20262",
-      "version": "2611",
-      "full_build": "16.0.20625.20262"
-    },
-    {
-      "release_date": "2026-12-19",
+      "release_date": "2026-12-18",
       "channel": "Current",
       "build": "20625.20254",
       "version": "2611",
       "full_build": "16.0.20625.20254"
     },
     {
-      "release_date": "2026-12-19",
+      "release_date": "2026-12-18",
       "channel": "Monthly Enterprise",
       "build": "20625.20254",
       "version": "2611",
       "full_build": "16.0.20625.20254"
     },
     {
-      "release_date": "2026-12-15",
-      "channel": "Current",
-      "build": "20625.20232",
-      "version": "2611",
-      "full_build": "16.0.20625.20232"
-    },
-    {
-      "release_date": "2026-12-15",
+      "release_date": "2026-12-18",
       "channel": "Monthly Enterprise",
-      "build": "20625.20232",
-      "version": "2611",
-      "full_build": "16.0.20625.20232"
-    },
-    {
-      "release_date": "2026-12-15",
-      "channel": "Monthly Enterprise",
-      "build": "20527.20288",
+      "build": "20527.20296",
       "version": "2610",
-      "full_build": "16.0.20527.20288"
+      "full_build": "16.0.20527.20296"
+    },
+    {
+      "release_date": "2026-12-18",
+      "channel": "Monthly Enterprise",
+      "build": "20430.20348",
+      "version": "2609",
+      "full_build": "16.0.20430.20348"
+    },
+    {
+      "release_date": "2026-12-18",
+      "channel": "Semi-Annual Enterprise",
+      "build": "20625.20254",
+      "version": "2611",
+      "full_build": "16.0.20625.20254"
+    },
+    {
+      "release_date": "2026-12-18",
+      "channel": "Semi-Annual Enterprise",
+      "build": "20527.20296",
+      "version": "2610",
+      "full_build": "16.0.20527.20296"
+    },
+    {
+      "release_date": "2026-12-18",
+      "channel": "Semi-Annual Enterprise",
+      "build": "20430.20348",
+      "version": "2609",
+      "full_build": "16.0.20430.20348"
     },
     {
       "release_date": "2026-12-08",
@@ -101,13 +108,6 @@
       "build": "20430.20332",
       "version": "2609",
       "full_build": "16.0.20430.20332"
-    },
-    {
-      "release_date": "2026-12-01",
-      "channel": "Current",
-      "build": "20625.20174",
-      "version": "2611",
-      "full_build": "16.0.20625.20174"
     },
     {
       "release_date": "2026-11-23",
