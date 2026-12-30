@@ -31,7 +31,6 @@ Repository = "https://github.com/altrhombus/DataForGeeks"
 [dependency-groups]
 dev = [
     "pytest>=8.0",
-    "pytest-httpx>=0.35",
     "ruff>=0.9",
     "pyright>=1.1",
 ]
