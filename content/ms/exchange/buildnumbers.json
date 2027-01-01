@@ -3,12 +3,12 @@
     "provider": "DataForGeeks",
     "apiVersion": "v2",
     "dataset": "exchange-server-build-numbers",
-    "recordCount": 350,
+    "recordCount": 353,
     "sourceUrls": [
       "https://learn.microsoft.com/en-us/exchange/new-features/build-numbers-and-release-dates"
     ],
-    "lastModified": "2026-12-02T01:04:01Z",
-    "lastCollected": "2026-12-02T01:04:01Z"
+    "lastModified": "2027-01-01T14:27:02Z",
+    "lastCollected": "2027-01-01T14:27:02Z"
   },
   "data": [
     {
@@ -2460,6 +2460,27 @@
       "build": "15.2.2562.57",
       "build_long": "15.02.2562.057",
       "release_date": "2026-11-10"
+    },
+    {
+      "product_name": "Exchange Server SE RTM Dec26SU",
+      "exchange_version": "SE",
+      "build": "15.2.2562.58",
+      "build_long": "15.02.2562.058",
+      "release_date": "2026-12-08"
+    },
+    {
+      "product_name": "Exchange Server SE CU1",
+      "exchange_version": "SE",
+      "build": "15.02.2956.4",
+      "build_long": "15.02.2956.004",
+      "release_date": "2026-12-10"
+    },
+    {
+      "product_name": "Exchange Server SE CU1 Dec26SU",
+      "exchange_version": "SE",
+      "build": "15.02.2956.6",
+      "build_long": "15.02.2956.006",
+      "release_date": "2026-12-10"
     }
   ]
 }
